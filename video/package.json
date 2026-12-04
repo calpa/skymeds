@@ -13,7 +13,7 @@
     "capture": "node scripts/capture-assets.cjs"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.380",
+    "@remotion/cli": "4.0.548",
     "@remotion/player": "4.0.380",
     "kokoro-js": "1.2.1",
     "react": "^18.3.1",
