@@ -1,0 +1,83 @@
+{
+ "builtAt": "2026-12-01T16:30:49.758Z",
+ "sources": [
+  {
+   "id": "stpug",
+   "label": "2021 年人口普查（小規劃統計區小合併組）",
+   "provider": "政府統計處（經 CSDI）",
+   "dataset": "censtatd_rcd_1635933193720_58660"
+  },
+  {
+   "id": "hospitals",
+   "label": "醫院管理局轄下醫院／機構目錄",
+   "provider": "醫院管理局（經 CSDI）",
+   "dataset": "fhb_rcd_1637028364270_14638"
+  },
+  {
+   "id": "elderlyCentres",
+   "label": "長者鄰舍中心",
+   "provider": "社會福利署（經 CSDI）",
+   "dataset": "swd_rcd_1629267205235_34036"
+  },
+  {
+   "id": "careHomes",
+   "label": "香港安老院位置",
+   "provider": "社會福利署（經 CSDI）",
+   "dataset": "swd_rcd_1633511356628_23572"
+  },
+  {
+   "id": "primaryClinics",
+   "label": "基層醫療服務點與就診人次",
+   "provider": "醫院管理局（經 CSDI）",
+   "dataset": "fhb_rcd_1637056228502_23233"
+  },
+  {
+   "id": "specialistClinics",
+   "label": "醫院管理局轄下專科門診診所目錄",
+   "provider": "醫院管理局（經 CSDI）",
+   "dataset": "fhb_rcd_1637120936400_35338"
+  },
+  {
+   "id": "ferryPiers",
+   "label": "渡輪碼頭位置",
+   "provider": "運輸署（經 CSDI；名稱與航線對照 data.gov.hk）",
+   "dataset": "td_rcd_1671692797539_19916"
+  },
+  {
+   "id": "land",
+   "label": "香港海岸線",
+   "provider": "OpenStreetMap（natural=coastline，ODbL）"
+  },
+  {
+   "id": "roads",
+   "label": "主要道路與鐵路（底圖參考，不參與計算）",
+   "provider": "OpenStreetMap（highway、railway，ODbL）"
+  },
+  {
+   "id": "places",
+   "label": "地名（底圖參考）",
+   "provider": "OpenStreetMap（place，ODbL）"
+  },
+  {
+   "id": "districts",
+   "label": "地方行政區分界（十八區）",
+   "provider": "民政事務總署（經 CSDI）",
+   "dataset": "had_rcd_1634523272907_75218"
+  }
+ ],
+ "counts": {
+  "stpug": 211,
+  "hospitals": 44,
+  "land": 85,
+  "roads": 24554,
+  "places": 1536,
+  "landFar": 37,
+  "elderlyCentres": 216,
+  "careHomes": 831,
+  "primaryClinics": 88,
+  "specialistClinics": 49,
+  "ferryPiers": 72,
+  "servicePoints": 1256,
+  "districts": 18
+ }
+}

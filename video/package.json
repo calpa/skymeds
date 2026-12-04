@@ -1,0 +1,28 @@
+{
+  "name": "skymeds-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tts": "npx tsx scripts/tts.mjs",
+    "tts:zh": "npx tsx scripts/tts.mjs --lang zh",
+    "tts:en": "npx tsx scripts/tts.mjs --lang en",
+    "srt": "npx tsx scripts/gen-srt.ts",
+    "proposal": "node scripts/print-proposal.mjs",
+    "render": "bash scripts/render-guard.sh",
+    "render:direct": "remotion render SkyMeds output/skymeds-60s.mp4 --crf=23 --concurrency=1",
+    "capture": "node scripts/capture-assets.cjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.380",
+    "@remotion/player": "4.0.380",
+    "kokoro-js": "1.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.380"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "playwright-core": "^1.65.0"
+  }
+}

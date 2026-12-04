@@ -1,0 +1,17 @@
+{
+ "name": "SkyMeds 候選配樂・天",
+ "icon": "🎬",
+ "category": "候選",
+ "origin": "generated",
+ "mood": "明亮輕盈：音樂盒、弦樂、豎琴，C 大調",
+ "instruments": [
+  "music_box",
+  "string_ensemble_1",
+  "orchestral_harp"
+ ],
+ "tracks": [
+  "T72 V7 O5 L4 E. R8 G. R8 V7 A. R8 G4 E8 F8 V10 E2 R2 V10 D. R8 E. R8 V10 F8 G8 A8 B8 C4. R8 V12 E8 G8 C4. R8 D8 E8 V12 F8 E8 D4 C8 D8 E4 V12 G8 A8 B4 C4. R8 V12 D8 C8 B8 A8 G4 R4 V12 E8 G8 C4. R8 D8 E8 V12 F8 E8 D4 C8 D8 E4 V12 A8 B8 C2 R4 V12 D8 E8 D8 C8 G2 V12 E8 F8 G8 A8 B4 G4 V12 A8 G8 F8 E8 D4 F4 V11 C1& C4 R4",
+  "T72 V5 O4 L1 R1 V5 R1 V6 O3 A1 V6 B1 V6 B1 V8 O4 C1 V8 D1 V8 C1 V8 O3 A1 V8 O4 C1 V8 D1 V8 O3 A1 V8 B1 V8 O4 C1 V8 D1 V7 C1& V7 C4 V7 R4",
+  "T72 V5 O4 L4 C E G2 V5 O3 A O4 C E2 V7 L8 O3 F A O4 C F C A O3 A O4 C V7 O3 G B O4 D G D B O3 B O4 D V7 O3 G B O4 D G D B O3 B O4 D V9 O3 C E G O4 C E G O5 C O4 G V9 O3 G B O4 D G D B O3 B O4 D V9 O3 A O4 C E A E C E C V9 O3 F A O4 C F C A O3 A O4 C V9 O3 C E G O4 C E G O5 C O4 G V9 O3 G B O4 D G D B O3 B O4 D V9 O3 F A O4 C F C A O3 A O4 C V9 O3 G B O4 D G D B O3 B O4 D V9 O3 A O4 C E A E C E C V9 O3 G B O4 D G D B O3 B O4 D V8 O4 L1 C1& C4 R4"
+ ]
+}

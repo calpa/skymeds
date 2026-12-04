@@ -1,0 +1,6 @@
+node_modules/
+output/
+public/voice/
+public/audio/
+__pycache__/
+out/
