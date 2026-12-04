@@ -1,0 +1,13 @@
+node_modules
+dist/
+.cloudflare/
+.wrangler/
+.dev.vars
+.env*
+# 原始下載檔不放進 repo（scripts/data 會重新下載）；前處理後的精簡資料在 public/data/
+.cache/
+*.log
+.DS_Store
+
+# Codex 生成的原始大圖（design/raw/）不入庫；提示詞留在 design/prompts/
+design/raw/

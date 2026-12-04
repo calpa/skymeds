@@ -1,0 +1,17 @@
+{
+ "name": "SkyMeds 候選配樂・玄",
+ "icon": "🎬",
+ "category": "候選",
+ "origin": "generated",
+ "mood": "稀疏神祕、轉折後轉亮：顫音琴、暖色鋪底、音樂盒，D 小調收在 D 大調",
+ "instruments": [
+  "vibraphone",
+  "pad_2_warm",
+  "music_box"
+ ],
+ "tracks": [
+  "T72 V7 O5 L2 A R V7 L4 F E D2 V10 L2 F R V10 L4 E C E2 V10 L4 C#2 D2 V12 L8 D8 E8 F4 A4 F4 V12 L4 E D C#2 V12 L8 F8 G8 A4 F4 D4 V12 L4 E F E2 V12 L8 A8 G8 F4 E4 D4 V12 L4 C# E A2 V12 L8 A8 B-8 A4 G4 F4 V12 L4 E C# D2 V12 L4 F8 G8 A4 F4 D4 V12 L4 E F# G2 V11 L1 F#1& F#4 R4",
+  "T72 V4 O3 L1 R1 V4 R1 V6 F V6 O2 C V6 O3 A V7 D V7 C V7 B- V7 C V7 D V7 B- V7 C V7 D V7 B- V7 C V6 D1& V6 D4 V6 R4",
+  "T72 V5 O4 L4 D F A2 V5 O3 L4 B- O4 D F2 V7 L8 O3 B- O4 D F B- F D F D V7 O3 F A O4 C F C A C A V7 O3 A C# O4 E A E C# E C# V9 O3 D F A O4 D F A O5 D A V9 O3 C E O4 G C G E G E V9 O3 B- O4 D F B- F D F D V9 O3 C E O4 G C G E G E V9 O4 D F A O5 D A O4 F A F V9 O3 B- O4 D F B- F D F D V9 O3 C E O4 G C G E G E V9 O4 D F A O5 D A O4 F A F V9 O3 B- O4 D F B- F D F D V9 O3 C E O4 G C G E G E V8 O3 L1 D1& D4 R4"
+ ]
+}

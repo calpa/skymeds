@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # GitHub 偶爾會在推播時回 500 並吃掉事件，留一個手動重跑的入口
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          # 版本只寫在 .nvmrc：本機的 nvm use 跟 CI 讀同一個檔，要換版本只改那一個檔
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      # 正式相依有已知漏洞就擋下來；開發相依的警告不擋
+      - run: npm audit --omit=dev
+      - run: npm run check
+      - run: npm test
+      - run: npm run build

@@ -1,0 +1,17 @@
+Generate four separate images with your image generation tool and save each one as a PNG file to the exact path given (relative to the repository root). After saving each file, print its path and byte size. Do not create or modify any other files.
+
+One coherent brand family for "SkyMeds", a Hong Kong medical-drone delivery planning prototype for a government smart-city competition. Style for all four: premium modern flat vector illustration, soft gradients, clean simple geometry, generous negative space, confident shapes, no heavy cartoon outlines. Palette: deep teal #0B8F86, dark navy-teal #0F2A33, warm off-white #F6F4EE, mist blue #CFE1E7, coral accent #FF6B4A, warm amber #F2A33A, violet accent #6C5CE7.
+
+STRICT RULES FOR ALL FOUR IMAGES: no text, no letters, no numbers, no logos, no watermarks, no real national or regional flags or emblems, no user-interface elements.
+
+1) design/raw/icon.png
+1024x1024 app icon. A rounded-square badge fills the whole canvas with a subtle vertical gradient from teal at the top to dark navy-teal at the bottom. Centered: a bold white shape that reads as both a medical cross and a small delivery drone seen from above (a cross-shaped body with four short rounded rotor arms ending in soft circular rotors). From the upper-right, a small coral dot trails a thin dashed coral arc toward the cross, suggesting a flight path. It must stay recognizable at 32 pixels: very few shapes, thick forms, strong contrast, nothing tiny.
+
+2) design/raw/hero.png
+1792x1024 landscape hero illustration. Stylized semi-isometric map view of Hong Kong waters: a large island on the left with a small modern hospital building marked by a white cross on a teal roof, two smaller green islands on the right, calm mist-blue sea with a faint dotted graticule. A white delivery drone carrying a small white medical box flies along a dashed coral arc from the hospital to the right-hand island. Early-morning warm light, a soft sunrise glow near the horizon, two or three soft clouds. Calm, optimistic, premium editorial style. Keep the upper-left third as clean, bright sky with very little detail so a headline can be placed over it.
+
+3) design/raw/agent.png
+1024x1024 avatar illustration on a plain flat off-white #F6F4EE background. A friendly but professional assistant character: a rounded white and teal floating drone-bot with a simple calm face (two small dark eyes, a gentle smile), four short rotor arms, a small glowing violet spark floating just above its head like an idea, a subtle soft shadow below. Centered, filling about 70 percent of the canvas, nothing else in the frame, the background perfectly flat and uniform.
+
+4) design/raw/pin.png
+1024x1024 illustration on a plain flat off-white #F6F4EE background. A single map-pin shaped like a rounded teardrop capsule in deep teal with a bold white medical cross in its circular head, a thin coral heartbeat line crossing the lower part of the head, a soft glossy highlight on the upper-left, a soft shadow underneath. Three-quarter view, centered, filling about 70 percent of the canvas, background perfectly flat and uniform, nothing else in the frame.

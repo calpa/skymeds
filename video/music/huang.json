@@ -1,0 +1,17 @@
+{
+ "name": "SkyMeds 候選配樂・黃",
+ "icon": "🎬",
+ "category": "候選",
+ "origin": "generated",
+ "mood": "莊重有氣勢：法國號、弦樂、定音鼓，C 大調",
+ "instruments": [
+  "french_horn",
+  "string_ensemble_1",
+  "timpani"
+ ],
+ "tracks": [
+  "T72 V7 O4 L2 C R V7 L4 G A G2 V10 L2 E R V10 L4 F E D2 V10 L8 E F G A B4 G4 V12 L8 C C C C E4 G4 V12 L4 G2 F8 E8 D4 V12 L4 E4. D8 C2 V12 L4 D8 E8 F4 G2 V12 L8 C C C C E4 G4 V12 L4 A2 G8 F8 E4 V12 L4 F4. E8 D2 V12 L4 G2 E4 C4 V12 L8 A B O5 C D E4 C4 V12 L8 D C O4 B4 A4 B4 V11 O4 L1 C1& C4 R4",
+  "T72 V5 O4 L1 R1 V5 R1 V7 E V7 D V7 D V9 E V9 D V9 C V9 C V9 E V9 C V9 O3 B V9 O4 E V9 E V9 D V8 C1& V8 C4 V8 R4",
+  "T72 V5 O2 L1 R1 V5 R1 V7 L4 C R C R V7 C R C R V7 L8 C C C C G4 G4 V9 V15 N49 V10 C C C C C C C V9 L2 G C V9 L4 C R C R V9 L1 F V9 L8 C C C C C C C C V9 L1 F V9 L2 G C V9 L1 C V9 L4 C R C R V9 L2 G G V8 L1 C1& C4 R4"
+ ]
+}

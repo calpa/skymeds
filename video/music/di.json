@@ -1,0 +1,17 @@
+{
+ "name": "SkyMeds 候選配樂・地",
+ "icon": "🎬",
+ "category": "候選",
+ "origin": "generated",
+ "mood": "溫暖有人味：長笛、尼龍弦吉他、大提琴，G 大調",
+ "instruments": [
+  "flute",
+  "cello",
+  "acoustic_guitar_nylon"
+ ],
+ "tracks": [
+  "T72 V7 O5 L2 D R V7 L4 O4 B A O5 D2 V9 L4 G F# E D V9 L4 E F# D2 V9 L8 O4 D E F# G A B O5 D R V11 L4 B8 A8 G4 B4 D4 V11 L4 E D O4 B2 V11 L8 O4 B A B O5 D E D O4 B A V11 L4 O4 A G2 R4 V11 L8 O5 D8 E8 D4 B4 G4 V11 L4 E C E2 V11 L4 F# D F# A V11 L4 B4. D8 G2 V11 L8 O4 B A B O5 D E F# G A V11 L4 F# E D2 V10 L1 G1& G4 R4",
+  "T72 V5 O2 L1 G V5 E V7 O3 C V7 D V7 D V9 G V9 D V9 E V9 C V9 G V9 C V9 D V9 G V9 E V9 C2 V8 D2 V8 O2 G1& V8 G4 V8 R4",
+  "T72 V6 O3 L8 O3 G B O4 D G D O3 B D B V6 O3 E G B O4 E B O3 G B G V8 O2 C O3 E G O4 C O3 G E G E V8 O3 D F# A O4 D A O3 F# A F# V8 O3 D F# A O4 D A O3 F# A F# V10 O3 G B O4 D G D O3 B D B V10 O3 D F# A O4 D A O3 F# A F# V10 O3 E G B O4 E B O3 G B G V10 O2 C O3 E G O4 C O3 G E G E V10 O3 G B O4 D G D O3 B D B V10 O2 C O3 E G O4 C O3 G E G E V10 O3 D F# A O4 D A O3 F# A F# V10 O3 G B O4 D G D O3 B D B V10 O3 E G B O4 E B O3 G B G V10 O2 C O3 E G O4 C O3 D F# A O4 D V9 O3 L1 G1& G4 R4"
+ ]
+}
